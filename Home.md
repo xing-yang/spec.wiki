@@ -1,2 +1,2 @@
-Welcome to the spec wiki!こんにちは！ 
+Welcome to the spec wiki!
 
